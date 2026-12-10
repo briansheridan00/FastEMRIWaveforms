@@ -2,7 +2,7 @@
 # Visit https://bit.ly/cffinit to generate yours today!
 
 cff-version: 1.2.0
-title: FastEMRIWaveforms
+title: FastEMRIWaveforms (mode-indices-analysis fork)
 message: >-
   If you use this software, please make sure to cite both
   the software itself, the papers 'arXiv:2008.06071' and
@@ -35,15 +35,16 @@ authors:
     family-names: Hughes
     affiliation: Massachusetts Institute of Technology
     orcid: 'https://orcid.org/0000-0001-6211-1388'
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.3969004
-    description: Zenodo repository of this project
+  - given-names: Zachary
+    family-names: Nasipak
+    affiliation: University of Southampton
+    orcid: 'https://orcid.org/0000-0002-5109-9704'
+  - given-names: Brian
+    family-names: Sheridan
+    affiliation: University of Nottingham
+    orcid: 'https://orcid.org/0009-0000-1314-6795'
 repository-code: >-
-  https://github.com/BlackHolePerturbationToolkit/FastEMRIWaveforms
-url: 'https://bhptoolkit.org/FastEMRIWaveforms/html/index.html'
-repository: 'https://zenodo.org/records/3969004'
-repository-artifact: 'https://pypi.org/project/fastemriwaveforms/'
+  https://github.com/briansheridan00/FastEMRIWaveforms/tree/mode-indices-analysis
 abstract: >-
   This package contains the highly modular framework for
   fast and accurate extreme mass ratio inspiral (EMRI)
