@@ -59,13 +59,20 @@ keywords:
   - Waveform
 license: MIT
 references:
+  - type: software
+    title: FastEMRIWaveforms
+    abbreviation: "FEW"
+    authors:
+      - name: "FastEMRIWaveforms developers"
+    repository-code: 'https://github.com/BlackHolePerturbationToolkit/FastEMRIWaveforms'
+    doi: 10.5281/zenodo.3969004
   - abbreviation: "Chapman-Bird:2025xtd"
     authors:
       - family-names: Chapman-Bird
         given-names: Christian E. A.
       - family-names: Speri
         given-names: Lorenzo
-      - family-names: Nazipak
+      - family-names: Nasipak
         given-names: Zachary
       - family-names: Burke
         given-names: Ollie
